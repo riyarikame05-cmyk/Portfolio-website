@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riya Rikame | Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+}
+
+.navbar{
+background:#0f172a;
+}
+
+.navbar-brand,
+.nav-link{
+color:white !important;
+}
+
+.hero{
+background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+color:white;
+padding:120px 0;
+text-align:center;
+}
+
+.hero img{
+width:180px;
+height:180px;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+}
+
+.hero h1{
+font-size:3rem;
+font-weight:700;
+margin-top:20px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.section-title{
+font-weight:700;
+margin-bottom:40px;
+text-align:center;
+color:#0f172a;
+}
+
+.skill-card{
+background:#f8fafc;
+padding:20px;
+border-radius:12px;
+text-align:center;
+transition:0.4s;
+margin-bottom:20px;
+}
+
+.skill-card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.project-card{
+border:none;
+border-radius:15px;
+overflow:hidden;
+transition:0.4s;
+height:100%;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+.project-card .card-body{
+padding:25px;
+}
+
+.timeline{
+background:#f8fafc;
+padding:25px;
+border-left:5px solid #38bdf8;
+border-radius:10px;
+}
+
+.achievement-box{
+background:#f8fafc;
+padding:20px;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.contact{
+background:#0f172a;
+color:white;
+}
+
+.social a{
+font-size:28px;
+margin:10px;
+color:white;
+transition:.3s;
+}
+
+.social a:hover{
+color:#38bdf8;
+}
+
+footer{
+background:#020617;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+.btn-custom{
+background:#38bdf8;
+border:none;
+}
+
+.btn-custom:hover{
+background:#0ea5e9;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+Riya Rikame
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#skills">Skills</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#experience">Experience</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="container">
+
+<img src="Riya.img.jpeg" alt="Profile">
+
+<h1>
+Hi, I'm <span>Riya Rikame</span>
+</h1>
+
+<h4>
+Electronics & Computer Science Engineer
+</h4>
+
+<p class="lead mt-3">
+Passionate about Web Development, IoT, Machine Learning,
+Real-Time Systems and Software Engineering.
+</p>
+
+<div class="mt-4">
+
+<a href="Riya_Rikame Resume.pdf.pdf"
+class="btn btn-custom btn-lg me-2"
+target="_blank">
+Download Resume
+</a>
+
+<a href="#projects"
+class="btn btn-outline-light btn-lg">
+View Projects
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" class="py-5">
+
+<div class="container">
+
+<h2 class="section-title">
+About Me
+</h2>
+
+<p class="text-center fs-5">
+I am an Electronics and Computer Science Engineering student
+at Shree LR Tiwari College of Engineering and Technology,
+Mumbai with a CGPA of 8.0.
+
+I enjoy creating innovative software solutions using
+Machine Learning, IoT, Web Technologies and Data Analytics.
+My goal is to contribute to impactful projects while
+continuously improving my technical skills.
+</p>
+
+</div>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills" class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="section-title">
+Technical Skills
+</h2>
+
+<div class="row">
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-java fa-3x mb-3"></i>
+<h5>Java</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-python fa-3x mb-3"></i>
+<h5>Python</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-js fa-3x mb-3"></i>
+<h5>JavaScript</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fas fa-database fa-3x mb-3"></i>
+<h5>MySQL</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-node-js fa-3x mb-3"></i>
+<h5>Node.js</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-html5 fa-3x mb-3"></i>
+<h5>HTML5</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-css3-alt fa-3x mb-3"></i>
+<h5>CSS3</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-github fa-3x mb-3"></i>
+<h5>GitHub</h5>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects" class="py-5">
+
+<div class="container">
+
+<h2 class="section-title">
+Projects
+</h2>
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+
+<div class="card project-card">
+
+<div class="card-body">
+
+<h4>🏠 Home Automation System</h4>
+
+<p>
+Developed an IoT-based Home Automation System using
+Arduino and ESP8266 for remote control of appliances.
+</p>
+
+<ul>
+<li>Arduino & ESP8266</li>
+<li>Relay Module Integration</li>
+<li>Wireless Device Control</li>
+<li>IoT Automation</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card project-card">
+
+<div class="card-body">
+
+<h4>🎵 Mood-Based Song Recommendation</h4>
+
+<p>
+AI-powered recommendation system using
+OpenCV, TensorFlow and HAAR Cascade.
+</p>
+
+<ul>
+<li>Emotion Detection</li>
+<li>Face Recognition</li>
+<li>TensorFlow Model</li>
+<li>Real-Time Recommendation</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card project-card">
+
+<div class="card-body">
+
+<h4>☀ Solar Power Prediction</h4>
+
+<p>
+Machine Learning project using Random Forest Regression
+for solar energy generation forecasting.
+</p>
+
+<ul>
+<li>Python</li>
+<li>Scikit-Learn</li>
+<li>Pandas & NumPy</li>
+<li>Streamlit Dashboard</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Experience -->
+
+<section id="experience" class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="section-title">
+Experience
+</h2>
+
+<div class="timeline">
+
+<h4>
+Circuit Wizard of Microprocessor & Microcontroller
+</h4>
+
+<p>
+Worked on Information Retrieval and Knowledge Engineering.
+Designed and simulated embedded system circuits using
+PIC microcontrollers and created PCB layouts for
+automation-based applications.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Achievements -->
+
+<section class="py-5">
+
+<div class="container">
+
+<h2 class="section-title">
+Leadership & Achievements
+</h2>
+
+<div class="achievement-box">
+Led development of multiple academic projects.
+</div>
+
+<div class="achievement-box">
+Built and deployed Solar Power Prediction System.
+</div>
+
+<div class="achievement-box">
+Designed IoT-based Home Automation Solution.
+</div>
+
+<div class="achievement-box">
+Developed AI-based Mood Recommendation System.
+</div>
+
+<div class="achievement-box">
+Hands-on experience in Machine Learning,
+IoT, Data Analysis and Web Development.
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="contact py-5">
+
+<div class="container text-center">
+
+<h2>Contact Me</h2>
+
+<p>
+📧 riyarikame05@gmail.com
+</p>
+
+<p>
+📍 Mumbai, India
+</p>
+
+<p>
+📞 +91 9930232622/7738361976
+</p>
+
+<div class="social">
+
+<a href="https://github.com/riyarikame05-cmyk">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/riya-rikame-37b303320"
+   target="_blank">
+    <i class="fab fa-linkedin"></i>
+</a>
+
+<a href="mailto:riyarikame05@gmail.com">
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Riya Rikame | Portfolio Website
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
